@@ -18,7 +18,7 @@ export const heroData = {
   primaryCta: { label: 'Explore My Work', href: '#projects' },
   secondaryCta: { label: 'Say Hello', href: '#contact' },
   polaroidCaption: 'building with python & coffee ☕',
-  profileImage: 'public/images/hero.jpeg', // Paste photo in public/images/ and set e.g. '/images/profile.jpg'
+  profileImage: '/images/hero.jpeg', // Paste photo in public/images/ and set e.g. '/images/profile.jpg'
   stickers: [
     { text: 'Odoo 16–19', bg: 'bg-lavender', rotate: '-6deg' },
     { text: 'Python & AI', bg: 'bg-yellow', rotate: '5deg' },
@@ -350,7 +350,7 @@ export const beyondCodingData = {
       sticker: 'fuel ☕',
       bg: 'bg-yellow',
       rotate: '-2deg',
-      image: 'public/images/coffee2.jpeg', // e.g. '/images/hobby-coffee.jpg'
+      image: '/images/coffee2.jpeg', // e.g. '/images/hobby-coffee.jpg'
       placeholderLabel: 'Add your favorite cafe photo here',
     },
     {
@@ -360,7 +360,7 @@ export const beyondCodingData = {
       sticker: 'nature lover 🌿',
       bg: 'bg-lavender',
       rotate: '2deg',
-      image: 'public/images/2.jpeg', // e.g. '/images/hobby-nature.jpg'
+      image: '/images/2.jpeg', // e.g. '/images/hobby-nature.jpg'
       placeholderLabel: 'Add a favorite nature photo here',
     },
     {
@@ -370,7 +370,7 @@ export const beyondCodingData = {
       sticker: 'creative 🎨',
       bg: 'bg-pink',
       rotate: '-1.5deg',
-      image: 'public/images/1.jpeg', // e.g. '/images/hobby-design.jpg'
+      image: '/images/1.jpeg', // e.g. '/images/hobby-design.jpg'
       placeholderLabel: 'Add a creative hobby photo here',
     },
     {
@@ -380,7 +380,7 @@ export const beyondCodingData = {
       sticker: 'recharge 🎧',
       bg: 'bg-mint',
       rotate: '2.5deg',
-      image: 'public/images/3.jpeg', // e.g. '/images/hobby-walks.jpg'
+      image: '/images/3.jpeg', // e.g. '/images/hobby-walks.jpg'
       placeholderLabel: 'Add a weekend / travel photo here',
     },
   ],
